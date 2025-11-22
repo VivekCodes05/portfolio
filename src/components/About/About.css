@@ -1,0 +1,82 @@
+#about{
+    width: 100%;
+    min-height: 100vh;
+    display:flex
+}
+.aboutleft{
+    height:auto;
+    width:50%;
+    gap:40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#circle-line{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#circle{
+    height:60px;
+    width:60px;
+    border-radius: 50%;
+    background-color: rgb(83, 221, 242);
+    box-shadow: 2px 2px 20px rgb(83, 221, 242);
+}
+#line{
+    width:4px;
+    height:80px;
+    background-color: aliceblue;
+}
+#aboutdetails{
+    display: flex;
+    gap:20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    height:100%;
+    width:50%;
+    padding-left: 40px;
+}
+.personalinfo, .education, .skills{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+#aboutdetails h1{
+    background: linear-gradient(to right ,rgb(224, 18, 211),white);
+    background-clip: text;
+    color: transparent; 
+}
+#aboutdetails ul{
+    list-style: none;;
+}
+#aboutdetails span{
+    color:rgb(83, 221, 242);
+}
+#aboutdetails li{
+    color:aliceblue
+}
+.aboutright{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    height: auto;
+    width:50%;
+}
+@media (max-width:700px){
+    #about{
+        flex-direction: column;
+        height:auto;
+    }
+    .aboutleft, .aboutright{
+        width:100%;
+        height:auto;
+        
+         padding:20px 0;
+    }
+}
